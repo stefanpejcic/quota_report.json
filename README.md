@@ -19,3 +19,7 @@ Run:
   ]
 }
 ```
+
+---
+
+This script was developed for [the OpenPanel project](https://openpanel.com) and is used by the [`opencli user-quota` command](https://github.com/stefanpejcic/opencli/blob/podman/user/quota.sh).
